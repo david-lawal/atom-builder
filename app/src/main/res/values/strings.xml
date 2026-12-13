@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">AtomBuilder</string>
+
+    <!-- Placeholder for fragments -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- Home screen -->
+    <string name="home_title">ATOM BUILDER</string>
+    <string name="home_subtitle">BUILD. DISCOVER. LEARN.</string>
+    <string name="home_description">Explore the building blocks of everything around you.</string>
+    <string name="play_game">Play Game</string>
+    <string name="how_to_play">How To Play</string>
+    <string name="version_text">ATOM BUILDER - V1.0</string>
+    <string name="home_high_score">PERSONAL BEST: %1$d</string>
+
+    <!-- Instruction screen -->
+    <string name="instructions_title">HOW TO PLAY</string>
+    <string name="instructions_subtitle">"MASTER THE BUILDING BLOCKS</string>
+    <string name="proton_title">Protons</string>
+    <string name="proton_description">Determine the element\'s atomic number.</string>
+    <string name="neutron_title">Neutrons</string>
+    <string name="neutron_description">Contribute to the atom\'s mass.</string>
+    <string name="electron_title">Electrons</string>
+    <string name="electron_description">Balance the positive charge of protons in a neutral atom.</string>
+
+    <string name="objective_title">YOUR OBJECTIVE</string>
+    <string name="objective_description">1. Identify the target atom.\n2. Add or remove particles.\n3. Check your answer.\n4. Progress through all 10 levels.\n\nScoring: Earn more points by completing atoms with fewer incorrect attempts.\nInteraction:Tap the nucleus or electrons shell to learn more about them.\nScientific accuracy: The animated atom is a simplified educational model.</string>
+    <string name="back_to_menu">Back to Menu</string>
+
+    <!-- particle symbols -->
+    <string name="proton_symbol">P+</string>
+    <string name="neutron_symbol">N⁰</string>
+    <string name="electron_symbol">E-</string>
+
+    <!-- Game screen -->
+    <string name="level_initial_text">LEVEL 1/10</string>
+    <string name="score_initial_text">SCORE: 0</string>
+    <string name="target_label">BUILD THIS ATOM</string>
+
+    <string name="target_symbol">H</string>
+    <string name="target_name">Hydrogen-1</string>
+    <string name="target_atomic_number">Atomic number: 1</string>
+    <string name="target_mass_number">Mass number: 1</string>
+
+    <string name="atomic_number_label">Atomic no.</string>
+    <string name="mass_number_label">Mass no.</string>
+    <string name="charge_label">Charge</string>
+    <string name="default_count">0</string>
+
+    <string name="subtract">-</string>
+    <string name="add">+</string>
+
+    <string name="feedback_text">Build the target atom</string>
+    <string name="check_button">Check Atom</string>
+    <string name="reset_button">Reset Atom</string>
+
+    <!-- Results screen -->
+    <string name="results_title">GAME COMPLETE</string>
+    <string name="results_subtitle">YOU\'VE MASTERED THE ELEMENTS</string>
+
+    <string name="final_score_label">FINAL SCORE</string>
+    <string name="maximum_score_label">OUT OF 1000</string>
+
+    <string name="atoms_built_label">Atoms built</string>
+    <string name="accuracy_label">Accuracy</string>
+    <string name="personal_best_label">Personal best</string>
+    <string name="new_personal_best">New personal best!</string>
+
+    <string name="play_again">Play Again</string>
+
+    <string name="default_atoms_built">0/10</string>
+    <string name="default_accuracy">0%</string>
+
+</resources>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+  <group android:scaleX="0.7"
+      android:scaleY="0.7"
+      android:translateX="18"
+      android:translateY="18">
+
+      <group
+          android:pivotX="60"
+          android:pivotY="60">
+
+          <path
+              android:pathData="M11, 60, A49, 21 0, 1 1, 109 60 A49, 21 0, 1 1, 11 60"
+              android:strokeWidth="2.5"
+              android:strokeColor="#38BDF8" />
+
+          <group
+              android:pivotX="60"
+              android:pivotY="60"
+              android:rotation="60" >
+
+              <path
+                  android:pathData="M11, 60, A49, 21 0, 1 1, 109 60 A49, 21 0, 1 1, 11 60"
+                  android:strokeWidth="2.5"
+                  android:strokeColor="#38BDF8" />
+          </group>
+
+          <group
+              android:pivotX="60"
+              android:pivotY="60"
+              android:rotation="120" >
+
+              <path
+                  android:pathData="M11, 60, A49, 21 0, 1 1, 109 60 A49, 21 0, 1 1, 11 60"
+                  android:strokeWidth="2.5"
+                  android:strokeColor="#38BDF8" />
+          </group>
+
+          <path
+              android:fillColor="#F87171"
+              android:pathData="M60, 51 A9, 9 0, 1 1, 60 69 A9, 9 0, 1 1, 60 51" />
+
+          <path
+              android:fillColor="#38BDF8"
+              android:pathData="M109, 55 A5, 5 0, 1 1, 109 65 A5, 5 0, 1 1, 109 55" />
+      </group>
+  </group>
+</vector>
