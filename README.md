@@ -74,7 +74,14 @@ flowchart TD
 
 ## Screenshots
 
-Application screenshots and gameplay demonstrations coming soon.
+| Home Screen | Instructions | Gameplay |
+|:---:|:---:|:---:|
+| <img src="screenshots/home.png" width="240"> | <img src="screenshots/instructions.png" width="240"> | <img src="screenshots/gameplay.png" width="240"> |
+
+| Answer Feedback | Results Screen |
+|:---:|:---:|
+| <img src="screenshots/feedback.png" width="240"> | <img src="screenshots/results.png" width="240"> |
+
 
 ## Getting Started
 
