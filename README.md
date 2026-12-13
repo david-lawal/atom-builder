@@ -18,6 +18,16 @@ progressive levels, covering the first ten elements of the periodic table.
 Developed as part of my final-year Mobile Development module at the
 University of Salford.
 
+## Screenshots
+
+| Home Screen | Instructions | Gameplay |
+|:---:|:---:|:---:|
+| <img src="screenshots/home.png" width="240"> | <img src="screenshots/instructions.png" width="240"> | <img src="screenshots/gameplay.png" width="240"> |
+
+| Answer Feedback | Results Screen |
+|:---:|:---:|
+| <img src="screenshots/feedback.png" width="240"> | <img src="screenshots/results.png" width="240"> |
+
 ## Key Features
 
 - Ten interactive gameplay levels
@@ -71,17 +81,6 @@ flowchart TD
     F -->|No| D
     G --> H[Results Screen]
 ```
-
-## Screenshots
-
-| Home Screen | Instructions | Gameplay |
-|:---:|:---:|:---:|
-| <img src="screenshots/home.png" width="240"> | <img src="screenshots/instructions.png" width="240"> | <img src="screenshots/gameplay.png" width="240"> |
-
-| Answer Feedback | Results Screen |
-|:---:|:---:|
-| <img src="screenshots/feedback.png" width="240"> | <img src="screenshots/results.png" width="240"> |
-
 
 ## Getting Started
 
